@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="1" passed="1" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2025-09-28T16:30:47 IST" name="Suite" finished-at="2025-09-28T16:30:50 IST" duration-ms="2788">
+    <groups>
+    </groups>
+    <test started-at="2025-09-28T16:30:47 IST" name="Test" finished-at="2025-09-28T16:30:50 IST" duration-ms="2788">
+      <class name="Search.SearchNew">
+        <test-method is-config="true" signature="tearUp()[pri:0, instance:Search.SearchNew@d4342c2]" started-at="2025-09-28T16:30:16 IST" name="tearUp" finished-at="2025-09-28T16:30:47 IST" duration-ms="31354" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearUp -->
+        <test-method signature="Search1()[pri:0, instance:Search.SearchNew@d4342c2]" started-at="2025-09-28T16:30:47 IST" name="Search1" finished-at="2025-09-28T16:30:50 IST" duration-ms="2745" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- Search1 -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:Search.SearchNew@d4342c2]" started-at="2025-09-28T16:30:50 IST" name="tearDown" finished-at="2025-09-28T16:30:50 IST" duration-ms="477" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- Search.SearchNew -->
+    </test> <!-- Test -->
+  </suite> <!-- Suite -->
+</testng-results>
